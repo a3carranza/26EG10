@@ -3,11 +3,43 @@
 
 # Overview
 
-This was the Experiment 1 for the dissertation. 2x2 factorial design
-within subjects. IV 1: Task Instruction (Focus on math vs typing task),
-IV2: Cognitive load (Hard vs Easy math problems). Completed online.
-Typing task was made easier to 3 key sequence (1-2-2) rather than a four
-key sequence used in Pilot.
+Experiment 1 tested whether a simple typing task could work as a
+secondary-task measure of cognitive load. The logic comes from the
+dual-task paradigm. When a primary task uses more of a person’s limited
+cognitive resources, fewer resources are left for a concurrent secondary
+task, and secondary-task performance should drop. A good secondary task
+should therefore track changes in primary-task load. It should also be
+easy to administer and should not interfere much with the primary task.
+
+The experiment used a 2 × 2 within-subjects factorial design, so every
+participant completed all four conditions. The first independent
+variable was Task Instruction: participants were told to prioritize
+either the math task or the typing task. The second was Cognitive Load:
+the math problems were either easy or hard. In every condition,
+participants did both tasks at the same time. The experiment was run
+online.
+
+In the easy condition, the math problems were basic arithmetic
+(addition, subtraction, multiplication and division). In the hard
+condition, they were one-step algebra problems. Each math block showed
+14 problems of one type, arranged in a 2 × 7 grid and labelled with
+letters. Participants worked through the problems in alphabetical order
+and said each answer out loud, stating the letter first and then the
+answer (e.g., “A, 12”).
+
+Participants typed a three-key sequence (1-2-2) over and over. This was
+simpler than the four-key sequence used in the pilot study. The change
+was made so that the typing task’s own difficulty would not get in the
+way of detecting load from the math task. The aim was a secondary task
+undemanding enough that changes in typing performance would mainly
+reflect the load imposed by the math problems.
+
+If the typing task is sensitive to cognitive load, typing performance
+should be worse when the math problems are hard than when they are easy.
+The instruction manipulation tests whether this effect depends on which
+task participants prioritize. The load effect on typing may be larger
+when the math task is prioritize, because participants would then send
+resources away from typing as math demands rise.
 
 ## Demographics
 
@@ -70,36 +102,6 @@ Collected: 95
 ![](README_files/figure-commonmark/Block_Score_Graph-1.png)
 
 *Note.* Error Bars denote SE. Score is out of 14.
-
-### Proportion correct from attempted
-
-
-    Error: ID
-              Df Sum Sq Mean Sq F value Pr(>F)
-    Residuals 68  1.131 0.01664               
-
-    Error: ID:focus_direction
-                    Df Sum Sq  Mean Sq F value Pr(>F)
-    focus_direction  1 0.0009 0.000942   0.117  0.734
-    Residuals       68 0.5487 0.008069               
-
-    Error: ID:math_difficulty
-                    Df Sum Sq Mean Sq F value   Pr(>F)    
-    math_difficulty  1 0.1446 0.14458   15.31 0.000214 ***
-    Residuals       68 0.6422 0.00944                     
-    ---
-    Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
-
-    Error: ID:focus_direction:math_difficulty
-                                    Df Sum Sq  Mean Sq F value Pr(>F)
-    focus_direction:math_difficulty  1 0.0017 0.001735   0.151  0.699
-    Residuals                       68 0.7838 0.011526               
-
-##### Attempted Graph
-
-![](README_files/figure-commonmark/unnamed-chunk-7-1.png)
-
-*Note.* Error Bars denote SE. Proportion correct from those attempted.
 
 ## Typing Task Data
 
