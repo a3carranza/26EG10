@@ -1,0 +1,120 @@
+---
+title: "Typing Task: Experiment 1"
+format: gfm
+---
+
+```{r, echo=FALSE}
+suppressWarnings(suppressMessages(
+  invisible(capture.output({
+    source("Scripts/Math_Answers.R", echo = FALSE)
+    source("Scripts/Math_TypeAnalysis.R", echo = FALSE)
+  }))
+))
+```
+# Overview 
+This was the Experiment 1 for the dissertation. 2x2 factorial design within subjects. IV 1: Task Instruction (Focus on math vs typing task), IV2: Cognitive load (Hard vs Easy math problems). Completed online. Typing task was made easier to 3 key sequence (1-2-2) rather than a four key sequence used in Pilot.
+
+```{r, echo=FALSE}
+demo<-read.csv("Data/Demographics.csv")
+
+mean_demo<-demo%>%
+  summarise(Mean = mean(age), n=n())
+
+Gender_demo<-demo%>%count(gender)
+
+```
+## Demographics
+Collected: 95
+
+*Removed:* 26
+
+**Total Participants Analyzed:** 69
+
+
+
+```{r, echo=FALSE}
+cat("Mean Age:", mean_demo$Mean, "\n")
+cat("Female:", Gender_demo$n[1], "\n")
+```
+
+
+## Math Problem Data
+
+### Anova results
+
+#### Block Score
+
+```{r, echo=FALSE}
+print(summary(model_score))
+```
+
+```{r, echo=FALSE}
+eta_squared(model_score, partial=TRUE)
+```
+
+#### Block Score Graph
+```{r, Block_Score_Graph, echo=FALSE}
+score_graph
+```
+*Note.* Error Bars denote SE. Score is out of 14.
+
+### Proportion correct from attempted
+
+```{r, echo=FALSE}
+print(summary(model_num))
+```
+
+##### Attempted Graph
+```{r, echo=FALSE}
+Number_graph
+```
+
+*Note.* Error Bars denote SE. Proportion correct from those attempted.
+
+## Typing Task Data
+
+### Anova for Typing Scores 
+
+```{r,echo=FALSE}
+summary(model)
+```
+
+```{r, echo=FALSE}
+eta_squared(model, partial=TRUE)
+```
+#### Average number of sequences typed across conditions.
+
+```{r, Sequences_graph, echo=FALSE}
+Math_graph
+```
+
+*Note.* Error Bars denote SE
+
+
+
+
+
+
+### Average number of sequences across time
+
+```{r, echo=FALSE}
+summary(ModelTime)
+```
+
+```{r, echo=FALSE}
+eta_squared(ModelTime)
+```
+
+
+```{r,Time_point_graph,echo=FALSE}
+time_point
+```
+
+*Note.* Error Bars denote SE
+
+#### Tukey-Adjusted Pairwise Comparisons of Sequence Counts Across Blocks
+
+```{r}
+print(TukeyTableTime)
+```
+
