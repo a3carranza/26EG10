@@ -71,36 +71,6 @@ Collected: 95
 
 *Note.* Error Bars denote SE. Score is out of 14.
 
-### Proportion correct from attempted
-
-
-    Error: ID
-              Df Sum Sq Mean Sq F value Pr(>F)
-    Residuals 68  1.131 0.01664               
-
-    Error: ID:focus_direction
-                    Df Sum Sq  Mean Sq F value Pr(>F)
-    focus_direction  1 0.0009 0.000942   0.117  0.734
-    Residuals       68 0.5487 0.008069               
-
-    Error: ID:math_difficulty
-                    Df Sum Sq Mean Sq F value   Pr(>F)    
-    math_difficulty  1 0.1446 0.14458   15.31 0.000214 ***
-    Residuals       68 0.6422 0.00944                     
-    ---
-    Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
-
-    Error: ID:focus_direction:math_difficulty
-                                    Df Sum Sq  Mean Sq F value Pr(>F)
-    focus_direction:math_difficulty  1 0.0017 0.001735   0.151  0.699
-    Residuals                       68 0.7838 0.011526               
-
-##### Attempted Graph
-
-![](README_files/figure-commonmark/unnamed-chunk-7-1.png)
-
-*Note.* Error Bars denote SE. Proportion correct from those attempted.
-
 ## Typing Task Data
 
 ### Anova for Typing Scores

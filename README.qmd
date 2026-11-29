@@ -58,18 +58,6 @@ score_graph
 ```
 *Note.* Error Bars denote SE. Score is out of 14.
 
-### Proportion correct from attempted
-
-```{r, echo=FALSE}
-print(summary(model_num))
-```
-
-##### Attempted Graph
-```{r, echo=FALSE}
-Number_graph
-```
-
-*Note.* Error Bars denote SE. Proportion correct from those attempted.
 
 ## Typing Task Data
 
