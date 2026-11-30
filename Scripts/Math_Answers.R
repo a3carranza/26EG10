@@ -140,3 +140,4 @@ score_graph <- ggplot(Graph_data, aes(x = math_difficulty,
   )
 
 score_graph
+

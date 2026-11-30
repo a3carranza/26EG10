@@ -47,15 +47,18 @@ Exclude_math <- Math_Answers %>%
   distinct(ID)
 
 # Participants excluded by hand
-# 62617: in one data set but not the other
-Manual_exclude <- bind_rows(
-  Raw_data     %>% filter(ID == "62617") %>% distinct(ID),
-  Math_Answers %>% filter(ID == "62617") %>% distinct(ID)
-)
+# 62617: in one data set but not the other, 60507 missing baseline data
+exclude_ids <- c("62617", "60507")
 
+Manual_exclude <- bind_rows(
+  Raw_data     %>% filter(ID %in% exclude_ids) %>% distinct(ID),
+  Math_Answers %>% filter(ID %in% exclude_ids) %>% distinct(ID)
+) %>%
+  distinct(ID)
 Total_Exclude <- bind_rows(Exclude_math, Filter_out, Manual_exclude) %>%
   distinct(ID)
 
+nrow(Total_Exclude) 
 
 # Math Data Graded --------------------------------------------------------
 

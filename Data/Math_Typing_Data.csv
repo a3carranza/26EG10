@@ -171,10 +171,6 @@ ID,condition,block_number,focus_direction,math_difficulty,Experiment_Section,seq
 60361,Hard-Math,2,math,hard,Math_DualTask,33
 60361,Easy-Math,3,math,easy,Math_DualTask,33
 60361,Hard-Typing,4,typing,hard,Math_DualTask,26
-60507,Hard-Math,1,math,hard,Math_DualTask,25
-60507,Easy-Math,2,math,easy,Math_DualTask,39
-60507,Hard-Typing,3,typing,hard,Math_DualTask,38
-60507,Easy-Typing,4,typing,easy,Math_DualTask,29
 60521,Easy-Math,1,math,easy,Math_DualTask,11
 60521,Easy-Typing,2,typing,easy,Math_DualTask,7
 60521,Hard-Typing,3,typing,hard,Math_DualTask,14
