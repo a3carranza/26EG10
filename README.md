@@ -45,13 +45,13 @@ resources away from typing as math demands rise.
 
 Collected: 95
 
-*Removed:*: 27
+*Removed:* 27
 
 **Total Participants Analyzed:** 68
 
-    Mean Age: 20.38235 
+Mean Age: 20.38
 
-    Female: 59 
+Female: 59
 
 ## Math Problem Data
 
@@ -64,6 +64,13 @@ Collected: 95
 | focus_direction                   |   1 |         67 |  0.12 |    .726 |       0.00 |
 | math_difficulty                   |   1 |         67 | 35.01 | \< .001 |       0.34 |
 | focus_direction × math_difficulty |   1 |         67 |  0.36 |    .551 |       0.01 |
+
+- **focus_direction:** *F*(1, 67) = 0.12, *p* = .726, η²<sub>p</sub> =
+  .00
+- **math_difficulty:** *F*(1, 67) = 35.01, *p* \< .001, η²<sub>p</sub> =
+  .34
+- **focus_direction × math_difficulty:** *F*(1, 67) = 0.36, *p* = .551,
+  η²<sub>p</sub> = .01
 
 #### Block Score Graph
 
@@ -81,6 +88,13 @@ Collected: 95
 | math_difficulty                   |   1 |         67 | 0.19 | .668 |       0.00 |
 | focus_direction × math_difficulty |   1 |         67 | 0.63 | .430 |       0.01 |
 
+- **focus_direction:** *F*(1, 67) = 0.97, *p* = .328, η²<sub>p</sub> =
+  .01
+- **math_difficulty:** *F*(1, 67) = 0.19, *p* = .668, η²<sub>p</sub> =
+  .00
+- **focus_direction × math_difficulty:** *F*(1, 67) = 0.63, *p* = .430,
+  η²<sub>p</sub> = .01
+
 #### Average number of sequences typed across conditions.
 
 ![](README_files/figure-commonmark/Sequences_graph-1.png)
@@ -93,13 +107,8 @@ Collected: 95
 |:-------------|----:|-----------:|------:|--------:|-----------:|
 | block_number |   5 |        335 | 125.2 | \< .001 |       0.65 |
 
-    # Effect Size for ANOVA (Type I)
-
-    Group           |    Parameter | Eta2 (partial) |       95% CI
-    --------------------------------------------------------------
-    ID:block_number | block_number |           0.65 | [0.60, 1.00]
-
-    - One-sided CIs: upper bound fixed at [1.00].
+- **block_number:** *F*(5, 335) = 125.20, *p* \< .001, η²<sub>p</sub> =
+  .65
 
 ![](README_files/figure-commonmark/Time_point_graph-1.png)
 
