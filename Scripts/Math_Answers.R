@@ -30,7 +30,7 @@ Wide_Math_Score <- Number_completed %>%
     values_from = Block_Score
   )
 
-write_csv(Wide_Math_Score, "Data/Math_Scores_wide.csv")
+#write_csv(Wide_Math_Score, "Data/Math_Scores_wide.csv")
 
 
 # Analysis based on Proportion completed from Attempted -------------------

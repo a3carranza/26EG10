@@ -34,7 +34,7 @@ aov_table <- function(fit) {
     filter(term == "Residuals") %>%
     select(stratum, df_error = df)
 
-  es <- as.data.frame(eta_squared(fit, partial = TRUE, verbose = FALSE))
+  es <- as.data.frame(eta_squared(fit, partial = TRUE, verbose = FALSE)) #eta_squared calculation
   es <- tibble(stratum = if ("Group" %in% names(es)) es$Group else "Within",
                term = es$Parameter,
                eta2p = es[[grep("^Eta2", names(es))[1]]])
