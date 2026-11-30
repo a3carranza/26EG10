@@ -118,9 +118,6 @@ cat("Female:", Gender_demo$n[1], "\n")
 print_aov(score_tab)
 ```
 
-```{r, echo=FALSE}
-eta_squared(model_score, partial=TRUE)
-```
 
 #### Block Score Graph
 ```{r, Block_Score_Graph, echo=FALSE}
@@ -137,9 +134,6 @@ score_graph
 print_aov(typing_tab)
 ```
 
-```{r, echo=FALSE}
-eta_squared(model, partial=TRUE)
-```
 #### Average number of sequences typed across conditions.
 
 ```{r, Sequences_graph, echo=FALSE}

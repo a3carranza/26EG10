@@ -47,7 +47,7 @@ Exclude_math <- Math_Answers %>%
   distinct(ID)
 
 # Participants excluded by hand
-# 62617: in one data set but not the other, 60507 missing baseline data
+# 62617 corrupted missing baseline and post data, 60507 missing baseline data
 exclude_ids <- c("62617", "60507")
 
 Manual_exclude <- bind_rows(

@@ -65,22 +65,6 @@ Collected: 95
 | math_difficulty                   |   1 |         67 | 35.01 | \< .001 |       0.34 |
 | focus_direction × math_difficulty |   1 |         67 |  0.36 |    .551 |       0.01 |
 
-    # Effect Size for ANOVA (Type I)
-
-    Group                              |                       Parameter
-    --------------------------------------------------------------------
-    ID:focus_direction                 |                 focus_direction
-    ID:math_difficulty                 |                 math_difficulty
-    ID:focus_direction:math_difficulty | focus_direction:math_difficulty
-
-    Group                              | Eta2 (partial) |       95% CI
-    ------------------------------------------------------------------
-    ID:focus_direction                 |       1.84e-03 | [0.00, 1.00]
-    ID:math_difficulty                 |           0.34 | [0.20, 1.00]
-    ID:focus_direction:math_difficulty |       5.32e-03 | [0.00, 1.00]
-
-    - One-sided CIs: upper bound fixed at [1.00].
-
 #### Block Score Graph
 
 ![](README_files/figure-commonmark/Block_Score_Graph-1.png)
@@ -96,22 +80,6 @@ Collected: 95
 | focus_direction                   |   1 |         67 | 0.97 | .328 |       0.01 |
 | math_difficulty                   |   1 |         67 | 0.19 | .668 |       0.00 |
 | focus_direction × math_difficulty |   1 |         67 | 0.63 | .430 |       0.01 |
-
-    # Effect Size for ANOVA (Type I)
-
-    Group                              |                       Parameter
-    --------------------------------------------------------------------
-    ID:focus_direction                 |                 focus_direction
-    ID:math_difficulty                 |                 math_difficulty
-    ID:focus_direction:math_difficulty | focus_direction:math_difficulty
-
-    Group                              | Eta2 (partial) |       95% CI
-    ------------------------------------------------------------------
-    ID:focus_direction                 |           0.01 | [0.00, 1.00]
-    ID:math_difficulty                 |       2.76e-03 | [0.00, 1.00]
-    ID:focus_direction:math_difficulty |       9.33e-03 | [0.00, 1.00]
-
-    - One-sided CIs: upper bound fixed at [1.00].
 
 #### Average number of sequences typed across conditions.
 
