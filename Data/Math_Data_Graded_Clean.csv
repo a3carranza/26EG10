@@ -3415,62 +3415,6 @@ ID,condition,focus_direction,math_difficulty,Experiment_Section,block_number,mat
 62597,Hard-Math,math,hard,Math_Problems_Displayed,4,L,x + 7 = 15,8,1,14,NA,He,NA
 62597,Hard-Math,math,hard,Math_Problems_Displayed,4,M,x / 2 = 11,22,1,14,NA,He,NA
 62597,Hard-Math,math,hard,Math_Problems_Displayed,4,N,8x = 72,9,1,14,NA,He,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,A,4 × 7,28,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,B,18 ÷ 3,6,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,C,9 + 18,27,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,D,24 ÷ 6,4,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,E,5 × 5,25,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,F,3 × 9,27,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,G,22 - 15,7,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,H,16 ÷ 2,8,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,I,27 ÷ 9,3,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,J,26 - 8,18,0,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,K,20 ÷ 5,4,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,L,7 × 3,21,1,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,M,6 × 4,24,0,14,NA,Mi,NA
-62617,Easy-Math,math,easy,Math_Problems_Displayed,1,N,8 + 21,29,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,A,x - 7 = 12,19,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,B,x + 11 = 25,14,0,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,C,6x = 48,8,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,D,x / 4 = 7,28,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,E,5x = 35,7,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,F,x / 5 = 8,40,0,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,G,x + 7 = 15,8,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,H,x / 2 = 6,12,0,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,I,x - 4 = 19,23,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,J,x - 1 = 17,18,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,K,x + 9 = 21,12,0,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,L,x / 2 = 11,22,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,M,x / 7 = 3,21,1,14,NA,Mi,NA
-62617,Hard-Math,math,hard,Math_Problems_Displayed,2,N,2x = 14,7,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,A,3x = 21,7,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,B,x / 3 = 5,15,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,C,x + 3 = 9,6,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,D,x + 4 = 13,9,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,E,x - 2 = 11,13,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,F,x + 6 = 20,14,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,G,4x = 32,8,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,H,x / 3 = 9,27,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,I,x - 5 = 4,9,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,J,x / 6 = 4,24,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,K,x - 6 = 14,20,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,L,x + 8 = 30,22,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,M,x - 8 = 3,11,1,14,NA,Mi,NA
-62617,Hard-Typing,typing,hard,Math_Problems_Displayed,3,N,8x = 72,9,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,A,30 - 17,13,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,B,15 + 12,27,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,C,30 - 14,16,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,D,11 + 19,30,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,E,25 - 16,9,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,F,2 × 8,16,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,G,13 + 14,27,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,H,6 × 5,30,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,I,7 + 13,20,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,J,29 - 12,17,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,K,4 + 23,27,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,L,28 ÷ 4,7,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,M,30 ÷ 6,5,1,14,NA,Mi,NA
-62617,Easy-Typing,typing,easy,Math_Problems_Displayed,4,N,24 - 9,15,1,14,NA,Mi,NA
 62646,Easy-Typing,typing,easy,Math_Problems_Displayed,1,A,7 × 3,21,1,14,NA,Au,NA
 62646,Easy-Typing,typing,easy,Math_Problems_Displayed,1,B,27 ÷ 9,3,1,14,NA,Au,NA
 62646,Easy-Typing,typing,easy,Math_Problems_Displayed,1,C,20 ÷ 5,4,1,14,NA,Au,NA
