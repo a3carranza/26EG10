@@ -45,13 +45,13 @@ resources away from typing as math demands rise.
 
 Collected: 95
 
-*Removed:* 26
+*Removed:*: 27
 
-**Total Participants Analyzed:** 69
+**Total Participants Analyzed:** 68
 
-    Mean Age: 20.37681 
+    Mean Age: 20.38235 
 
-    Female: 60 
+    Female: 59 
 
 ## Math Problem Data
 
@@ -59,27 +59,11 @@ Collected: 95
 
 #### Block Score
 
-
-    Error: ID
-              Df Sum Sq Mean Sq F value Pr(>F)
-    Residuals 68  12.17   0.179               
-
-    Error: ID:focus_direction
-                    Df Sum Sq  Mean Sq F value Pr(>F)
-    focus_direction  1 0.0022 0.002237   0.076  0.784
-    Residuals       68 2.0067 0.029510               
-
-    Error: ID:math_difficulty
-                    Df Sum Sq Mean Sq F value   Pr(>F)    
-    math_difficulty  1 0.9864  0.9864   36.99 6.11e-08 ***
-    Residuals       68 1.8133  0.0267                     
-    ---
-    Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
-
-    Error: ID:focus_direction:math_difficulty
-                                    Df Sum Sq Mean Sq F value Pr(>F)
-    focus_direction:math_difficulty  1 0.0135 0.01348   0.531  0.469
-    Residuals                       68 1.7250 0.02537               
+| Effect                            |  df | df (error) |     F |       p | Partial η² |
+|:----------------------------------|----:|-----------:|------:|--------:|-----------:|
+| focus_direction                   |   1 |         67 |  0.12 |    .726 |       0.00 |
+| math_difficulty                   |   1 |         67 | 35.01 | \< .001 |       0.34 |
+| focus_direction × math_difficulty |   1 |         67 |  0.36 |    .551 |       0.01 |
 
     # Effect Size for ANOVA (Type I)
 
@@ -91,9 +75,9 @@ Collected: 95
 
     Group                              | Eta2 (partial) |       95% CI
     ------------------------------------------------------------------
-    ID:focus_direction                 |       1.11e-03 | [0.00, 1.00]
-    ID:math_difficulty                 |           0.35 | [0.21, 1.00]
-    ID:focus_direction:math_difficulty |       7.75e-03 | [0.00, 1.00]
+    ID:focus_direction                 |       1.84e-03 | [0.00, 1.00]
+    ID:math_difficulty                 |           0.34 | [0.20, 1.00]
+    ID:focus_direction:math_difficulty |       5.32e-03 | [0.00, 1.00]
 
     - One-sided CIs: upper bound fixed at [1.00].
 
@@ -107,25 +91,11 @@ Collected: 95
 
 ### Anova for Typing Scores
 
-
-    Error: ID
-              Df Sum Sq Mean Sq F value Pr(>F)
-    Residuals 68  42802   629.4               
-
-    Error: ID:focus_direction
-                    Df Sum Sq Mean Sq F value Pr(>F)
-    focus_direction  1   28.7   28.70   1.041  0.311
-    Residuals       68 1874.1   27.56               
-
-    Error: ID:math_difficulty
-                    Df Sum Sq Mean Sq F value Pr(>F)
-    math_difficulty  1    4.4   4.438   0.142  0.708
-    Residuals       68 2132.3  31.358               
-
-    Error: ID:focus_direction:math_difficulty
-                                    Df Sum Sq Mean Sq F value Pr(>F)
-    focus_direction:math_difficulty  1     11   10.96   0.296  0.588
-    Residuals                       68   2518   37.03               
+| Effect                            |  df | df (error) |    F |    p | Partial η² |
+|:----------------------------------|----:|-----------:|-----:|-----:|-----------:|
+| focus_direction                   |   1 |         67 | 0.97 | .328 |       0.01 |
+| math_difficulty                   |   1 |         67 | 0.19 | .668 |       0.00 |
+| focus_direction × math_difficulty |   1 |         67 | 0.63 | .430 |       0.01 |
 
     # Effect Size for ANOVA (Type I)
 
@@ -137,9 +107,9 @@ Collected: 95
 
     Group                              | Eta2 (partial) |       95% CI
     ------------------------------------------------------------------
-    ID:focus_direction                 |           0.02 | [0.00, 1.00]
-    ID:math_difficulty                 |       2.08e-03 | [0.00, 1.00]
-    ID:focus_direction:math_difficulty |       4.33e-03 | [0.00, 1.00]
+    ID:focus_direction                 |           0.01 | [0.00, 1.00]
+    ID:math_difficulty                 |       2.76e-03 | [0.00, 1.00]
+    ID:focus_direction:math_difficulty |       9.33e-03 | [0.00, 1.00]
 
     - One-sided CIs: upper bound fixed at [1.00].
 
@@ -151,24 +121,14 @@ Collected: 95
 
 ### Average number of sequences across time
 
-
-    Error: ID
-                 Df Sum Sq Mean Sq F value Pr(>F)
-    block_number  1    386   386.1   0.458  0.501
-    Residuals    67  56456   842.6               
-
-    Error: ID:block_number
-                  Df Sum Sq Mean Sq F value Pr(>F)    
-    block_number   5  41246    8249   125.5 <2e-16 ***
-    Residuals    339  22290      66                   
-    ---
-    Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+| Effect       |  df | df (error) |     F |       p | Partial η² |
+|:-------------|----:|-----------:|------:|--------:|-----------:|
+| block_number |   5 |        335 | 125.2 | \< .001 |       0.65 |
 
     # Effect Size for ANOVA (Type I)
 
     Group           |    Parameter | Eta2 (partial) |       95% CI
     --------------------------------------------------------------
-    ID              | block_number |       6.79e-03 | [0.00, 1.00]
     ID:block_number | block_number |           0.65 | [0.60, 1.00]
 
     - One-sided CIs: upper bound fixed at [1.00].
@@ -184,20 +144,20 @@ print(TukeyTableTime)
 ```
 
      contrast                        estimate       SE  df t.ratio p.value
-     block_number0 - block_number1  19.666198 1.386598 339  14.183  <.0001
-     block_number0 - block_number2  15.434314 1.386598 339  11.131  <.0001
-     block_number0 - block_number3  14.608227 1.386598 339  10.535  <.0001
-     block_number0 - block_number4  12.912575 1.386598 339   9.312  <.0001
-     block_number0 - block_number5  -8.783078 1.386598 339  -6.334  <.0001
-     block_number1 - block_number2  -4.231884 1.380521 339  -3.065  0.0282
-     block_number1 - block_number3  -5.057971 1.380521 339  -3.664  0.0039
-     block_number1 - block_number4  -6.753623 1.380521 339  -4.892  <.0001
-     block_number1 - block_number5 -28.449275 1.380521 339 -20.608  <.0001
-     block_number2 - block_number3  -0.826087 1.380521 339  -0.598  0.9911
-     block_number2 - block_number4  -2.521739 1.380521 339  -1.827  0.4500
-     block_number2 - block_number5 -24.217391 1.380521 339 -17.542  <.0001
-     block_number3 - block_number4  -1.695652 1.380521 339  -1.228  0.8228
-     block_number3 - block_number5 -23.391304 1.380521 339 -16.944  <.0001
-     block_number4 - block_number5 -21.695652 1.380521 339 -15.716  <.0001
+     block_number0 - block_number1  19.647059 1.391602 335  14.118  <.0001
+     block_number0 - block_number2  15.558824 1.391602 335  11.181  <.0001
+     block_number0 - block_number3  14.705882 1.391602 335  10.568  <.0001
+     block_number0 - block_number4  12.852941 1.391602 335   9.236  <.0001
+     block_number0 - block_number5  -8.926471 1.391602 335  -6.415  <.0001
+     block_number1 - block_number2  -4.088235 1.391602 335  -2.938  0.0409
+     block_number1 - block_number3  -4.941176 1.391602 335  -3.551  0.0058
+     block_number1 - block_number4  -6.794118 1.391602 335  -4.882  <.0001
+     block_number1 - block_number5 -28.573529 1.391602 335 -20.533  <.0001
+     block_number2 - block_number3  -0.852941 1.391602 335  -0.613  0.9901
+     block_number2 - block_number4  -2.705882 1.391602 335  -1.944  0.3770
+     block_number2 - block_number5 -24.485294 1.391602 335 -17.595  <.0001
+     block_number3 - block_number4  -1.852941 1.391602 335  -1.332  0.7673
+     block_number3 - block_number5 -23.632353 1.391602 335 -16.982  <.0001
+     block_number4 - block_number5 -21.779412 1.391602 335 -15.651  <.0001
 
     P value adjustment: tukey method for comparing a family of 6 estimates 
