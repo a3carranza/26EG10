@@ -49,9 +49,9 @@ Collected: 95
 
 **Total Participants Analyzed:** 69
 
-    Mean Age: 20.34286 
+    Mean Age: 20.37681 
 
-    Female: 61 
+    Female: 60 
 
 ## Math Problem Data
 
