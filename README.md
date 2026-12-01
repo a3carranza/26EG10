@@ -47,6 +47,8 @@ Collected: 95
 
 *Removed:* 27
 
+22 for non-compliance in math sections, 5 for corrupted data
+
 **Total Participants Analyzed:** 68
 
 Mean Age: 20.38
