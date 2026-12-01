@@ -1,6 +1,6 @@
 source("Library.R")
 
-
+library(rstatix)
 # Load data ---------------------------------------------------------------
 
 Math_Data <- read_csv("Data/Math_Typing_Data.csv") %>%
@@ -180,32 +180,21 @@ combined_math <- bind_rows(Math_Data, Continous_Data) %>%
     ID = as.factor(ID)
   )
 
-combined_math %>%
-  group_by(block_number) %>%
-  summarise(
-    n          = n(),
-    mean_count = mean(sequence_count, na.rm = TRUE),
-    sd_count   = sd(sequence_count, na.rm = TRUE)
-  )
+  
 
-nlevels(combined_math$block_number)
+between.aov <- anova_test(data = combined_math, dv = sequence_count, wid = ID,
+                          within = block_number)
+get_anova_table(between.aov)
 
-ModelTime <- aov(
-  sequence_count ~ block_number + Error(ID / block_number),
-  data = combined_math
-)
-summary(ModelTime)
+between_pair <- combined_math %>%
+  pairwise_t_test(sequence_count ~ block_number, paired = TRUE,
+                  p.adjust.method = "holm")
+between_pair
 
-TukeyResults <- pairs(
-  emmeans(ModelTime, ~ block_number),
-  adjust = "tukey"
-)
-
-TukeyTableTime <- as.data.frame(summary(TukeyResults))
 
 time_point <- ggplot(combined_math, aes(x = block_number,
-                                        y = sequence_count,
-                                        group = 1)) +
+                                                y = sequence_count,
+                                                group = 1)) +
   stat_summary(fun = mean, geom = "line", color = "black", linewidth = 1) +
   stat_summary(fun = mean, geom = "point", color = "black", size = 3) +
   stat_summary(fun.data = mean_se, geom = "errorbar",
