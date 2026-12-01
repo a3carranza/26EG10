@@ -119,6 +119,10 @@ Mauchly’s test indicated a violation of sphericity, *W* = 0.07, *p* \<
 
 *Note.* Error Bars denote SE
 
+**Pairwise t-tests were conducted across the 6 time-points, with
+p-values adjusted using the Holm–Bonferroni method to maintain a
+familywise error rate of .05**
+
 | group1   | group2  | statistic |  df | p.adj | p.adj.signif |
 |:---------|:--------|----------:|----:|------:|:-------------|
 | Baseline | Block 1 |    13.046 |  67 | 0.000 | \*\*\*\*     |
