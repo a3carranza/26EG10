@@ -196,11 +196,10 @@ time.aov <- anova_test(data = combined_math, dv = sequence_count, wid = ID,
                           within = block_number)
 get_anova_table(time.aov)
 
-time_pair <- combined_math %>%
+time_pair <- time_pair <- combined_math %>%
   pairwise_t_test(sequence_count ~ block_number, paired = TRUE,
                   p.adjust.method = "holm")
 time_pair
-
 
 time_point <- ggplot(combined_math, aes(x = block_number,
                                                 y = sequence_count,

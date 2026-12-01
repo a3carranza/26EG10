@@ -119,17 +119,7 @@ apa_rstatix <- function(tab) {
   cat("\n", lines, "", sep = "\n")
 }
 
-# Holm-adjusted paired t-tests
-print_pairs <- function(pairs) {
-  pairs <- as_tibble(unclass(pairs))
-  pairs %>%
-    mutate(group1 = unname(section_labels[group1]),
-           group2 = unname(section_labels[group2]),
-           p.adj  = fmt_p(p.adj)) %>%
-    select(group1, group2, n1, statistic, df, p.adj, p.adj.signif) %>%
-    kable(digits = 2, align = "llrrrrc",
-          col.names = c("Group 1", "Group 2", "n", "t", "df", "p (Holm)", ""))
-}
+
 
 
 time_tab <- rstatix_table(time.aov)
@@ -230,5 +220,7 @@ time_point
 
 
 ```{r, echo=FALSE}
-print_pairs(time_pair)
+time_pair %>%
+  select(group1, group2, statistic, df, p.adj, p.adj.signif) %>%
+  knitr::kable(digits = 3)
 ```
