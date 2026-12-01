@@ -38,7 +38,7 @@ model <- aov(
   data = Math_Data
 )
 summary(model)
-eta_squared(model, partial = TRUE)
+effectsize::eta_squared(model, partial = TRUE)
 
 focus_avg <- Math_Data %>%
   group_by(focus_direction) %>%
@@ -178,18 +178,28 @@ combined_math <- bind_rows(Math_Data, Continous_Data) %>%
     ),
     block_number = factor(block_number),
     ID = as.factor(ID)
-  )
+  )%>%mutate(block_number = fct_recode(block_number,
+                                       "Baseline"    = "0",
+                                       "Block 1" = "1",
+                                       "Block 2" = "2",
+                                       "Block 3" = "3",
+                                       "Block 4" = "4",
+                                       "Post"      = "5"),
+             block_number = fct_relevel(block_number,
+                                        "Baseline", "Block 1", "Block 2", "Block 3", 
+                                        "Block 4", "Post"))
+  
 
   
 
-between.aov <- anova_test(data = combined_math, dv = sequence_count, wid = ID,
+time.aov <- anova_test(data = combined_math, dv = sequence_count, wid = ID,
                           within = block_number)
-get_anova_table(between.aov)
+get_anova_table(time.aov)
 
-between_pair <- combined_math %>%
+time_pair <- combined_math %>%
   pairwise_t_test(sequence_count ~ block_number, paired = TRUE,
                   p.adjust.method = "holm")
-between_pair
+time_pair
 
 
 time_point <- ggplot(combined_math, aes(x = block_number,
