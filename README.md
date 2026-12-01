@@ -103,38 +103,31 @@ Female: 59
 
 ### Average number of sequences across time
 
-| Effect       |  df | df (error) |     F |       p | Partial η² |
-|:-------------|----:|-----------:|------:|--------:|-----------:|
-| block_number |   5 |        335 | 125.2 | \< .001 |       0.65 |
+| Effect       |   df | df (error) |     F |       p | Generalized η² |
+|:-------------|-----:|-----------:|------:|--------:|---------------:|
+| block_number | 2.18 |     145.99 | 125.2 | \< .001 |           0.34 |
 
-- **block_number:** *F*(5, 335) = 125.20, *p* \< .001, η²<sub>p</sub> =
-  .65
+- **block_number:** *F*(2.18, 145.99) = 125.20, *p* \< .001,
+  η²<sub>G</sub> = .34
 
 ![](README_files/figure-commonmark/Time_point_graph-1.png)
 
 *Note.* Error Bars denote SE
 
-#### Tukey-Adjusted Pairwise Comparisons of Sequence Counts Across Blocks
-
-``` r
-print(TukeyTableTime)
-```
-
-     contrast                        estimate       SE  df t.ratio p.value
-     block_number0 - block_number1  19.647059 1.391602 335  14.118  <.0001
-     block_number0 - block_number2  15.558824 1.391602 335  11.181  <.0001
-     block_number0 - block_number3  14.705882 1.391602 335  10.568  <.0001
-     block_number0 - block_number4  12.852941 1.391602 335   9.236  <.0001
-     block_number0 - block_number5  -8.926471 1.391602 335  -6.415  <.0001
-     block_number1 - block_number2  -4.088235 1.391602 335  -2.938  0.0409
-     block_number1 - block_number3  -4.941176 1.391602 335  -3.551  0.0058
-     block_number1 - block_number4  -6.794118 1.391602 335  -4.882  <.0001
-     block_number1 - block_number5 -28.573529 1.391602 335 -20.533  <.0001
-     block_number2 - block_number3  -0.852941 1.391602 335  -0.613  0.9901
-     block_number2 - block_number4  -2.705882 1.391602 335  -1.944  0.3770
-     block_number2 - block_number5 -24.485294 1.391602 335 -17.595  <.0001
-     block_number3 - block_number4  -1.852941 1.391602 335  -1.332  0.7673
-     block_number3 - block_number5 -23.632353 1.391602 335 -16.982  <.0001
-     block_number4 - block_number5 -21.779412 1.391602 335 -15.651  <.0001
-
-    P value adjustment: tukey method for comparing a family of 6 estimates 
+| Group 1 | Group 2 |   n |      t |  df | p (Holm) |          |
+|:--------|:--------|----:|-------:|----:|---------:|:--------:|
+| NA      | NA      |  68 |  13.05 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |   9.82 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |   8.76 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |   7.80 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |  -7.53 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |  -5.74 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |  -5.08 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |  -7.30 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 | -15.52 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |  -1.05 |  67 |     .297 |    ns    |
+| NA      | NA      |  68 |  -3.96 |  67 |  \< .001 |  \*\*\*  |
+| NA      | NA      |  68 | -13.70 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 |  -2.18 |  67 |     .066 |    ns    |
+| NA      | NA      |  68 | -12.75 |  67 |  \< .001 | \*\*\*\* |
+| NA      | NA      |  68 | -12.30 |  67 |  \< .001 | \*\*\*\* |
