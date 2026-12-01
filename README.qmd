@@ -209,11 +209,11 @@ aov_tab <- get_anova_table(time.aov)   # GG applied automatically
 sph     <- time.aov$`Mauchly's Test for Sphericity`
 gg      <- time.aov$`Sphericity Corrections`
 
-fmt_p <- function(p) ifelse(p < .001, "< .001", paste("=", sub("^0", "", sprintf("%.3f", p))))
+fmt_p2 <- function(p) ifelse(p < .001, "< .001", paste("=", sub("^0", "", sprintf("%.3f", p))))
 ```
 
 Mauchly's test indicated a violation of sphericity, *W* = `r sprintf("%.2f", sph$W)`,
-*p* `r fmt_p(sph$p)`, so Greenhouse–Geisser corrected values are reported
+*p* `r fmt_p2(sph$p)`, so Greenhouse–Geisser corrected values are reported
 (ε = `r sub("^0", "", sprintf("%.2f", gg$GGe))`)
 
 ```{r, echo=FALSE}
