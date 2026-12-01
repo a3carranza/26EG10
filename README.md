@@ -103,6 +103,9 @@ Female: 59
 
 ### Average number of sequences across time
 
+Mauchly’s test indicated a violation of sphericity, *W* = 0.07, *p* \<
+.001, so Greenhouse–Geisser corrected values are reported (ε = .44)
+
 | Effect       |   df | df (error) |     F |       p | Generalized η² |
 |:-------------|-----:|-----------:|------:|--------:|---------------:|
 | block_number | 2.18 |     145.99 | 125.2 | \< .001 |           0.34 |
